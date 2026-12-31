@@ -52,7 +52,10 @@ Salve os prints na pasta `evidencias/` com estes nomes.
 
 ![Workflow](<img width="1328" height="604" alt="01_workflow png" src="https://github.com/user-attachments/assets/4eb93909-01e5-44d5-8786-9bea4c852217" />
 )
-![Carga da base](evidencias/02_base.png)
+![Carga da base](<img width="625" height="315" alt="02_base png" src="https://github.com/user-attachments/assets/69a390e9-07c9-48b4-91ef-eced4eec2911" />
+)
+<img width="921" height="222" alt="fluxo" src="https://github.com/user-attachments/assets/7f5bff1f-7777-45ce-ac62-50993bb208a2" />
+
 ![Resposta direta](evidencias/03_resposta.png)
 ![Chamada MCP](evidencias/04_mcp.png)
 ![Aprovação](evidencias/05_aprovacao.png)
