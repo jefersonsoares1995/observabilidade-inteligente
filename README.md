@@ -50,7 +50,8 @@ O n8n precisa de URL pública com HTTPS.
 ## Evidências
 Salve os prints na pasta `evidencias/` com estes nomes.
 
-![Workflow](evidencias/01_workflow.png)
+![Workflow](<img width="1328" height="604" alt="01_workflow png" src="https://github.com/user-attachments/assets/4eb93909-01e5-44d5-8786-9bea4c852217" />
+)
 ![Carga da base](evidencias/02_base.png)
 ![Resposta direta](evidencias/03_resposta.png)
 ![Chamada MCP](evidencias/04_mcp.png)
